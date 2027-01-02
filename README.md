@@ -5,8 +5,8 @@ A playground to fiddle around with different things that I make take an interest
 # Project setup
 
 You will need the following applications to work with the project:
-- Git
-- XAMPP
+- [Git](https://git-scm.com/)
+- [XAMPP](https://www.apachefriends.org/download.html)
   - Needed for running the Apache server and PHP locally.
-- NodeJS (26.15.1)
-- Visual Studio Code (or other editor)
+- [NodeJS](https://nodejs.org/en) (26.15.1)
+- [Visual Studio Code](https://code.visualstudio.com/download) (or any other editor)
